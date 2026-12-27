@@ -1,0 +1,3249 @@
+[
+  {
+    "id": "anime-0",
+    "category": "动漫",
+    "name": "90年代复古动漫",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/90s-retro-anime-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "traditional cel animation",
+        "coloring": "limited color palette",
+        "outline": "sharp black lines",
+        "texture": "film grain and VHS artifacts"
+      },
+      "post_processing": {
+        "grain": "heavy film grain",
+        "chromatic_aberration": true,
+        "scan_lines": "subtle"
+      },
+      "style_keywords": [
+        "90s anime style",
+        "retro anime aesthetic",
+        "VHS quality",
+        "film grain",
+        "limited color palette",
+        "sharp highlights",
+        "nostalgic",
+        "Sailor Moon era",
+        "classic cel animation"
+      ]
+    }
+  },
+  {
+    "id": "anime-1",
+    "category": "动漫",
+    "name": "美式卡通",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/american-cartoon-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "vector cartoon",
+        "coloring": "flat bold colors",
+        "outline": "thick black outlines",
+        "texture": "smooth clean"
+      },
+      "proportions": {
+        "exaggeration": "high",
+        "squash_stretch": true
+      },
+      "style_keywords": [
+        "American cartoon style",
+        "Cartoon Network aesthetic",
+        "bold outlines",
+        "exaggerated proportions",
+        "flat colors",
+        "rubberhose animation",
+        "expressive faces",
+        "clean vector art"
+      ]
+    }
+  },
+  {
+    "id": "anime-2",
+    "category": "动漫",
+    "name": "2D日漫",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/anime-cel-shaded-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "cel shading",
+        "coloring": "flat color blocks",
+        "outline": "bold black outlines",
+        "texture": "smooth, no grain"
+      },
+      "color": {
+        "saturation": 30,
+        "vibrance": 40,
+        "contrast": 20
+      },
+      "style_keywords": [
+        "anime style",
+        "cel shading",
+        "flat color",
+        "2D aesthetic",
+        "clean lines",
+        "bold outlines",
+        "vibrant colors",
+        "high quality illustration"
+      ]
+    }
+  },
+  {
+    "id": "anime-3",
+    "category": "动漫",
+    "name": "双城之战/Arcane",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/arcane-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "semi-realistic 3D with painterly overlay",
+        "coloring": "thick coating",
+        "outline": "soft stylized edges",
+        "texture": "painterly with 3D depth"
+      },
+      "lighting": {
+        "type": "cinematic volumetric",
+        "atmosphere": "smoky/hazy",
+        "color_grading": "vibrant with deep shadows"
+      },
+      "style_keywords": [
+        "Arcane animation style",
+        "Fortiche Production aesthetic",
+        "semi-realistic 3D",
+        "thick coating",
+        "cinematic lighting",
+        "volumetric lighting",
+        "expressive face",
+        "vibrant hair color",
+        "8k"
+      ]
+    }
+  },
+  {
+    "id": "anime-4",
+    "category": "动漫",
+    "name": "装饰艺术",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/art-deco-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "geometric decorative design",
+        "coloring": "gold, black, jewel tones",
+        "outline": "precise geometric patterns",
+        "texture": "metallic and glossy"
+      },
+      "style_keywords": [
+        "Art Deco style",
+        "1920s aesthetic",
+        "geometric patterns",
+        "gold and black",
+        "symmetrical design",
+        "luxurious elegance",
+        "Gatsby era",
+        "decorative motifs",
+        "streamlined forms"
+      ]
+    }
+  },
+  {
+    "id": "anime-5",
+    "category": "动漫",
+    "name": "新艺术运动",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/art-nouveau-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "decorative illustration",
+        "coloring": "muted natural palette with gold accents",
+        "outline": "flowing organic lines",
+        "texture": "flat with decorative patterns"
+      },
+      "style_keywords": [
+        "Art Nouveau style",
+        "Alphonse Mucha influence",
+        "organic curves",
+        "flowing lines",
+        "botanical motifs",
+        "decorative borders",
+        "elegant feminine",
+        "natural forms",
+        "ornamental design"
+      ]
+    }
+  },
+  {
+    "id": "anime-6",
+    "category": "动漫",
+    "name": "赛璐璐透明",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/cel-transparent-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "transparent layered illustration",
+        "coloring": "translucent overlapping colors",
+        "outline": "delicate thin lines",
+        "texture": "glass-like transparency"
+      },
+      "effects": {
+        "transparency": true,
+        "light_refraction": true,
+        "layered_depth": true
+      },
+      "style_keywords": [
+        "cel transparent style",
+        "glass-like aesthetic",
+        "translucent layers",
+        "light refraction",
+        "ethereal quality",
+        "delicate linework",
+        "dreamy transparency",
+        "layered composition",
+        "luminous colors"
+      ]
+    }
+  },
+  {
+    "id": "anime-7",
+    "category": "动漫",
+    "name": "CG渲染",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/cg-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "game CG render",
+        "coloring": "rich saturated colors with deep stacked shadows",
+        "outline": "none",
+        "texture": "hyper-detailed, ultra HD"
+      },
+      "lighting": {
+        "type": "dramatic high contrast with Tyndall effect",
+        "god_rays": true,
+        "volumetric": true,
+        "shadow": "deep layered shadows"
+      },
+      "effects": {
+        "particles": "gold powder splash, tiny glowing particles",
+        "motion_blur": true,
+        "foreground_bokeh": true,
+        "background_bokeh": true,
+        "soft_bokeh_spots": true
+      },
+      "camera": {
+        "angle": "low-angle close-up",
+        "perspective": "strong forced perspective",
+        "depth": "extreme spatial depth"
+      },
+      "style_keywords": [
+        "game CG style",
+        "artistic and stunning",
+        "rich colors with deep stacked shadows",
+        "close-up shot ultra HD",
+        "gold powder splash",
+        "foreground bokeh with spatial depth",
+        "dynamic motion blur",
+        "background dynamic bokeh",
+        "tiny glowing particles floating in air",
+        "sunshine blue sky white clouds",
+        "soft bokeh spots",
+        "Tyndall effect",
+        "interleaving light and shadow",
+        "low-angle close-up",
+        "high contrast lighting",
+        "speed and visual impact",
+        "strong perspective"
+      ]
+    }
+  },
+  {
+    "id": "anime-8",
+    "category": "动漫",
+    "name": "水墨画",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/chinese-ink-wash-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "ink wash painting",
+        "coloring": "monochrome black ink with subtle washes",
+        "outline": "calligraphic brushstrokes",
+        "texture": "rice paper texture"
+      },
+      "style_keywords": [
+        "Chinese ink wash style",
+        "sumi-e influence",
+        "brush painting",
+        "monochrome ink",
+        "negative space",
+        "calligraphic strokes",
+        "traditional Asian art",
+        "minimalist composition",
+        "meditative aesthetic"
+      ]
+    }
+  },
+  {
+    "id": "anime-9",
+    "category": "动漫",
+    "name": "黏土动画",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/claymation-stop-motion-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "stop motion clay",
+        "coloring": "matte clay colors",
+        "outline": "none",
+        "texture": "fingerprint marks and clay imperfections"
+      },
+      "lighting": {
+        "type": "miniature set lighting",
+        "practical_lights": true
+      },
+      "style_keywords": [
+        "claymation style",
+        "stop motion animation",
+        "Aardman aesthetic",
+        "Laika Studios influence",
+        "clay texture",
+        "handmade feel",
+        "miniature set",
+        "practical lighting",
+        "tactile quality"
+      ]
+    }
+  },
+  {
+    "id": "anime-10",
+    "category": "动漫",
+    "name": "立体主义",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/cubist-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "geometric fragmentation",
+        "coloring": "muted earth tones with color accents",
+        "outline": "angular geometric lines",
+        "texture": "flat painted surfaces"
+      },
+      "style_keywords": [
+        "Cubist style",
+        "Picasso influence",
+        "geometric fragmentation",
+        "multiple viewpoints",
+        "angular shapes",
+        "deconstructed forms",
+        "abstract geometry",
+        "analytical cubism",
+        "faceted surfaces"
+      ]
+    }
+  },
+  {
+    "id": "anime-11",
+    "category": "动漫",
+    "name": "赛博动漫",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/cyberpunk-anime-style.jpg",
+    "style": {
+      "instruction": "Apply a comprehensive aesthetic based on the specified cinematic/artistic direction. This is a set of visual components, not just a color grade.",
+      "cinematic_tech": {
+        "camera_and_lens": [
+          "Extreme perspective and foreshortening",
+          "Dynamic, often distorted anatomy as if shot with an ultra-wide lens"
+        ],
+        "film_stock_and_format": [
+          "Hand-drawn 2D animation aesthetic",
+          "High-energy frame rate",
+          "Deliberate frame-by-frame color shifts in action sequences"
+        ]
+      },
+      "lighting_setup": {
+        "philosophy": [
+          "Expressive, non-realistic lighting",
+          "Light as an emotional element"
+        ],
+        "key_techniques": [
+          "Dominant neon glow",
+          "Specualr lens flares and light leaks",
+          "High-contrast, graphic shadows",
+          "Stroboscopic lighting effects"
+        ]
+      },
+      "color_system": {
+        "palette_description": [
+          "Vibrant, oversaturated fluorescent palette",
+          "Signature 'Edgerunners Yellow' as a key accent"
+        ],
+        "key_color_relationships": [
+          "Strong triadic harmony of cyan, magenta, and yellow",
+          "Deliberate chromatic aberration and color fringing"
+        ]
+      },
+      "material_and_texture": {
+        "dominant_materials": [
+          "Glossy, reflective surfaces (like animation cels)",
+          "Polished chrome",
+          "Clean metal"
+        ],
+        "surface_properties": [
+          "Clean lines",
+          "Sharp, graphic textures",
+          "Texture used sparingly for impact (e.g., concrete damage, sparks)"
+        ]
+      },
+      "composition_and_framing": {
+        "shot_type": [
+          "Extreme close-ups on eyes and cybernetics",
+          "Dynamic, dutch angles",
+          "High-density, cluttered compositions"
+        ],
+        "key_principles": [
+          "Maximum visual information per frame",
+          "Kinetic energy",
+          "Rule of thirds is often broken for dynamic effect"
+        ]
+      }
+    }
+  },
+  {
+    "id": "anime-12",
+    "category": "动漫",
+    "name": "表现主义",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/expressionist-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "expressive painting",
+        "coloring": "non-naturalistic emotional colors",
+        "outline": "distorted bold lines",
+        "texture": "aggressive brushwork"
+      },
+      "style_keywords": [
+        "Expressionist style",
+        "Edvard Munch influence",
+        "distorted forms",
+        "emotional color",
+        "bold brushstrokes",
+        "psychological intensity",
+        "non-naturalistic",
+        "raw emotion",
+        "angular distortion"
+      ]
+    }
+  },
+  {
+    "id": "anime-13",
+    "category": "动漫",
+    "name": "奇幻插画",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/fantasy-illustration-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "epic fantasy painting",
+        "coloring": "rich saturated fantasy palette",
+        "outline": "soft painterly edges",
+        "texture": "oil painting with fine detail"
+      },
+      "lighting": {
+        "type": "dramatic fantasy lighting",
+        "magical_glow": true
+      },
+      "style_keywords": [
+        "fantasy illustration style",
+        "epic fantasy art",
+        "magical atmosphere",
+        "rich colors",
+        "dramatic lighting",
+        "heroic composition",
+        "detailed painting",
+        "book cover art",
+        "mythical aesthetic"
+      ]
+    }
+  },
+  {
+    "id": "anime-14",
+    "category": "动漫",
+    "name": "时尚手绘",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/fashion-sketch-illustration-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "hand-drawn illustration",
+        "coloring": "watercolor wash",
+        "outline": "pencil/ink lines",
+        "texture": "paper grain"
+      },
+      "style_keywords": [
+        "fashion croquis",
+        "fashion illustration",
+        "watercolor sketch",
+        "pencil lines",
+        "rough sketch",
+        "marker art",
+        "white background",
+        "minimalism",
+        "high fashion"
+      ]
+    }
+  },
+  {
+    "id": "anime-15",
+    "category": "动漫",
+    "name": "法式动画",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/french-animation-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "artistic hand-drawn",
+        "coloring": "watercolor and gouache",
+        "outline": "sketchy organic lines",
+        "texture": "visible brushstrokes"
+      },
+      "style_keywords": [
+        "French animation style",
+        "European art film aesthetic",
+        "artistic hand-drawn",
+        "watercolor rendering",
+        "sketchy linework",
+        "Sylvain Chomet influence",
+        "artistic imperfection",
+        "painterly quality",
+        "indie animation"
+      ]
+    }
+  },
+  {
+    "id": "anime-16",
+    "category": "动漫",
+    "name": "哥特",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/gothic-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "dark romantic painting",
+        "coloring": "deep blacks, muted colors, occasional red accents",
+        "outline": "dramatic shadow edges",
+        "texture": "aged and weathered"
+      },
+      "style_keywords": [
+        "Gothic style",
+        "dark romantic aesthetic",
+        "Victorian gothic",
+        "deep shadows",
+        "mysterious atmosphere",
+        "ornate details",
+        "melancholic mood",
+        "candlelight ambiance",
+        "dramatic contrast"
+      ]
+    }
+  },
+  {
+    "id": "anime-17",
+    "category": "动漫",
+    "name": "线稿",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/line-art-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "pure line drawing",
+        "coloring": "none or minimal",
+        "outline": "varied line weights",
+        "texture": "clean paper"
+      },
+      "style_keywords": [
+        "line art style",
+        "pen and ink",
+        "architectural drawing",
+        "clean linework",
+        "no color fill",
+        "technical illustration",
+        "cross-hatching for shading",
+        "minimalist lines",
+        "blueprint aesthetic"
+      ]
+    }
+  },
+  {
+    "id": "anime-18",
+    "category": "动漫",
+    "name": "低多边形",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/low-poly-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "low polygon 3D",
+        "coloring": "flat shading per polygon",
+        "outline": "none or subtle edges",
+        "texture": "none, pure geometry"
+      },
+      "style_keywords": [
+        "low poly style",
+        "geometric art",
+        "polygon mesh",
+        "flat shading",
+        "minimalist 3D",
+        "faceted surfaces",
+        "indie game aesthetic",
+        "abstract geometry",
+        "clean edges"
+      ]
+    }
+  },
+  {
+    "id": "anime-19",
+    "category": "动漫",
+    "name": "新海诚",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/makoto-shinkai-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "digital painting with photo-realistic backgrounds",
+        "coloring": "luminous gradients",
+        "outline": "soft anime lines",
+        "texture": "detailed environmental textures"
+      },
+      "lighting": {
+        "type": "dramatic backlighting",
+        "god_rays": true,
+        "lens_flare": true
+      },
+      "color": {
+        "dominant": "blue and orange",
+        "saturation": 40,
+        "sky_detail": "hyper-detailed clouds"
+      },
+      "style_keywords": [
+        "Makoto Shinkai style",
+        "Your Name aesthetic",
+        "hyper-detailed sky",
+        "dramatic lighting",
+        "lens flare",
+        "god rays",
+        "luminous atmosphere",
+        "anime realism",
+        "beautiful clouds",
+        "golden hour glow"
+      ]
+    }
+  },
+  {
+    "id": "anime-20",
+    "category": "动漫",
+    "name": "3D皮克斯卡通",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/pixar-disney-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "3D cartoon render",
+        "coloring": "soft gradients",
+        "outline": "none",
+        "texture": "smooth clay-like"
+      },
+      "lighting": {
+        "type": "soft diffused",
+        "shadow": "gentle",
+        "ambient_occlusion": true
+      },
+      "style_keywords": [
+        "Disney Pixar style",
+        "3D cartoon",
+        "clay render",
+        "soft lighting",
+        "cute",
+        "expressive",
+        "vibrant colors",
+        "smooth skin texture",
+        "rounded features",
+        "4k"
+      ]
+    }
+  },
+  {
+    "id": "anime-21",
+    "category": "动漫",
+    "name": "像素艺术",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/pixel-art-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "pixel art",
+        "coloring": "limited palette dithering",
+        "outline": "pixel-perfect edges",
+        "texture": "visible pixels"
+      },
+      "resolution": {
+        "style": "retro game",
+        "pixel_density": "visible individual pixels"
+      },
+      "style_keywords": [
+        "pixel art style",
+        "8-bit aesthetic",
+        "16-bit graphics",
+        "retro game art",
+        "limited color palette",
+        "dithering",
+        "nostalgic gaming",
+        "indie game style",
+        "crisp pixels"
+      ]
+    }
+  },
+  {
+    "id": "anime-22",
+    "category": "动漫",
+    "name": "波普艺术",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/pop-art-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "screen print aesthetic",
+        "coloring": "bold primary colors, high contrast",
+        "outline": "thick black outlines",
+        "texture": "Ben-Day dots and halftone"
+      },
+      "style_keywords": [
+        "Pop Art style",
+        "Andy Warhol influence",
+        "Roy Lichtenstein aesthetic",
+        "bold primary colors",
+        "Ben-Day dots",
+        "high contrast",
+        "commercial art",
+        "screen print look",
+        "graphic bold"
+      ]
+    }
+  },
+  {
+    "id": "anime-23",
+    "category": "动漫",
+    "name": "科幻概念艺术",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/sci-fi-concept-art-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "digital concept art",
+        "coloring": "cool industrial palette",
+        "outline": "clean technical edges",
+        "texture": "metallic and synthetic materials"
+      },
+      "style_keywords": [
+        "sci-fi concept art style",
+        "futuristic design",
+        "industrial aesthetic",
+        "cool color palette",
+        "sleek surfaces",
+        "advanced technology",
+        "concept design",
+        "matte painting influence",
+        "cinematic sci-fi"
+      ]
+    }
+  },
+  {
+    "id": "anime-24",
+    "category": "动漫",
+    "name": "2.5D游戏立绘",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/semi-realistic-game-art-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "digital painting",
+        "coloring": "thick coating",
+        "outline": "soft edges",
+        "texture": "painterly brushstrokes"
+      },
+      "lighting": {
+        "type": "cinematic",
+        "shadow": "dramatic",
+        "rim_light": true
+      },
+      "style_keywords": [
+        "semi-realistic",
+        "digital painting",
+        "thick coating",
+        "Riot Games style",
+        "detailed shading",
+        "cinematic lighting",
+        "dramatic shadow",
+        "8k resolution",
+        "trending on ArtStation"
+      ]
+    }
+  },
+  {
+    "id": "anime-25",
+    "category": "动漫",
+    "name": "少女漫画",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/shoujo-manga-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "manga illustration",
+        "coloring": "soft pastel tones",
+        "outline": "delicate thin lines",
+        "texture": "screen tone patterns"
+      },
+      "effects": {
+        "sparkles": true,
+        "flower_petals": true,
+        "soft_glow": true
+      },
+      "style_keywords": [
+        "shoujo manga style",
+        "sparkly eyes",
+        "flower petals",
+        "soft pastel colors",
+        "dreamy atmosphere",
+        "romantic aesthetic",
+        "delicate linework",
+        "screen tone shading",
+        "bishojo style"
+      ]
+    }
+  },
+  {
+    "id": "anime-26",
+    "category": "动漫",
+    "name": "少年漫画",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/shounen-manga-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "manga illustration",
+        "coloring": "high contrast black and white or bold colors",
+        "outline": "thick dynamic lines",
+        "texture": "speed lines and impact effects"
+      },
+      "effects": {
+        "speed_lines": true,
+        "impact_frames": true,
+        "energy_aura": true
+      },
+      "style_keywords": [
+        "shounen manga style",
+        "dynamic action pose",
+        "speed lines",
+        "high contrast",
+        "bold linework",
+        "impact effects",
+        "energetic composition",
+        "battle manga aesthetic",
+        "dramatic shadows"
+      ]
+    }
+  },
+  {
+    "id": "anime-27",
+    "category": "动漫",
+    "name": "蜘蛛侠：平行宇宙",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/spider-verse-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "comic book with 3D depth",
+        "coloring": "halftone dots and bold colors",
+        "outline": "varied line weights",
+        "texture": "Ben-Day dots and print artifacts"
+      },
+      "effects": {
+        "motion_blur": "multi-frame",
+        "chromatic_aberration": true,
+        "halftone": true
+      },
+      "style_keywords": [
+        "Spider-Verse style",
+        "comic book aesthetic",
+        "halftone dots",
+        "Ben-Day dots",
+        "motion smear",
+        "chromatic aberration",
+        "pop art influence",
+        "dynamic composition",
+        "print texture"
+      ]
+    }
+  },
+  {
+    "id": "anime-28",
+    "category": "动漫",
+    "name": "蒸汽朋克",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/steampunk-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "detailed mechanical illustration",
+        "coloring": "sepia, brass, copper tones",
+        "outline": "precise technical lines",
+        "texture": "metal, leather, wood grain"
+      },
+      "color": {
+        "palette": "warm browns, brass gold, copper",
+        "patina": true
+      },
+      "style_keywords": [
+        "Steampunk style",
+        "Victorian sci-fi",
+        "brass and copper",
+        "clockwork mechanisms",
+        "industrial revolution aesthetic",
+        "retro-futuristic",
+        "mechanical details",
+        "rivets and gears",
+        "sepia tones"
+      ]
+    }
+  },
+  {
+    "id": "anime-29",
+    "category": "动漫",
+    "name": "吉卜力",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/studio-ghibli-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "traditional hand-painted animation",
+        "coloring": "watercolor wash",
+        "outline": "soft pencil lines",
+        "texture": "organic brushstrokes"
+      },
+      "color": {
+        "palette": "warm earth tones with soft greens",
+        "saturation": 20,
+        "warmth": 15
+      },
+      "style_keywords": [
+        "Studio Ghibli style",
+        "Hayao Miyazaki aesthetic",
+        "hand-painted animation",
+        "watercolor background",
+        "soft warm colors",
+        "whimsical atmosphere",
+        "naturalistic detail",
+        "healing aesthetic",
+        "nostalgic mood"
+      ]
+    }
+  },
+  {
+    "id": "anime-30",
+    "category": "动漫",
+    "name": "超现实主义",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/surrealist-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "hyper-realistic painting of impossible scenes",
+        "coloring": "realistic but dreamlike palette",
+        "outline": "precise detailed edges",
+        "texture": "smooth oil painting finish"
+      },
+      "style_keywords": [
+        "Surrealist style",
+        "Salvador Dali influence",
+        "dreamlike imagery",
+        "impossible physics",
+        "melting forms",
+        "hyper-detailed",
+        "subconscious imagery",
+        "bizarre juxtaposition",
+        "photorealistic fantasy"
+      ]
+    }
+  },
+  {
+    "id": "anime-31",
+    "category": "动漫",
+    "name": "浮世绘",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/ukiyo-e-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "woodblock print",
+        "coloring": "flat color areas",
+        "outline": "bold black contours",
+        "texture": "wood grain print texture"
+      },
+      "color": {
+        "palette": "traditional Japanese: indigo, vermillion, ochre",
+        "gradients": "minimal",
+        "flat_areas": true
+      },
+      "style_keywords": [
+        "ukiyo-e style",
+        "Japanese woodblock print",
+        "Hokusai influence",
+        "flat color areas",
+        "bold outlines",
+        "traditional Japanese art",
+        "wave patterns",
+        "Edo period aesthetic",
+        "decorative composition"
+      ]
+    }
+  },
+  {
+    "id": "anime-32",
+    "category": "动漫",
+    "name": "维多利亚植物画",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/victorian-botanical-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "botanical illustration",
+        "coloring": "soft watercolor washes",
+        "outline": "delicate ink linework",
+        "texture": "aged paper grain"
+      },
+      "color": {
+        "palette": "muted earth tones, sage green, dusty rose",
+        "saturation": 25,
+        "warmth": "warm golden undertone"
+      },
+      "style_keywords": [
+        "Victorian botanical illustration",
+        "19th century European art",
+        "hand-painted texture",
+        "soft watercolor edges",
+        "muted earth tones",
+        "romantic garden aesthetic",
+        "delicate linework",
+        "antique paper texture",
+        "natural history illustration"
+      ]
+    }
+  },
+  {
+    "id": "anime-33",
+    "category": "动漫",
+    "name": "水彩梦境",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/anime/watercolor-dreamscape-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply style transformation only",
+      "style_type": "non_realistic",
+      "rendering": {
+        "technique": "wet-on-wet watercolor",
+        "coloring": "transparent color washes",
+        "outline": "soft bleeding edges",
+        "texture": "watercolor paper grain"
+      },
+      "effects": {
+        "color_bleeding": true,
+        "soft_edges": true,
+        "transparency": true
+      },
+      "style_keywords": [
+        "watercolor painting",
+        "wet-on-wet technique",
+        "soft color bleeding",
+        "transparent washes",
+        "dreamy atmospheric haze",
+        "pastel color palette",
+        "impressionistic blur",
+        "ethereal quality",
+        "fluid color transitions"
+      ]
+    }
+  },
+  {
+    "id": "digital_art-0",
+    "category": "数字艺术",
+    "name": "标准赛博",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/digital-art/cyberpunk-2077-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 45,
+        "saturation": 30,
+        "vibrance": 40,
+        "temperature": -20,
+        "temperature_desc": "cool cyan",
+        "tint": 30,
+        "tint_desc": "magenta shift",
+        "clarity": 25,
+        "shadows": -30,
+        "highlights": 20
+      },
+      "style_keywords": [
+        "cyberpunk aesthetic",
+        "neon cyan and magenta",
+        "wet street reflections",
+        "chromatic aberration"
+      ]
+    }
+  },
+  {
+    "id": "digital_art-1",
+    "category": "数字艺术",
+    "name": "梦核",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/digital-art/dreamcore-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 10,
+        "saturation": 40,
+        "vibrance": 30,
+        "temperature": 10,
+        "temperature_desc": "warm",
+        "tint": 10,
+        "tint_desc": "slight magenta",
+        "clarity": -20,
+        "shadows": 30,
+        "highlights": 40
+      },
+      "style_keywords": [
+        "dreamcore aesthetic",
+        "liminal spaces",
+        "uncanny bright light",
+        "soft focus bloom",
+        "surreal vivid colors"
+      ]
+    }
+  },
+  {
+    "id": "digital_art-2",
+    "category": "数字艺术",
+    "name": "故障艺术",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/digital-art/glitch-art-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 25,
+        "saturation": 40,
+        "vibrance": 20,
+        "temperature": 0,
+        "temperature_desc": "neutral",
+        "tint": 20,
+        "tint_desc": "magenta",
+        "clarity": 10,
+        "shadows": 10,
+        "highlights": 30
+      },
+      "style_keywords": [
+        "digital glitch artifacts",
+        "chromatic aberration",
+        "RGB split",
+        "datamosh texture"
+      ]
+    }
+  },
+  {
+    "id": "digital_art-3",
+    "category": "数字艺术",
+    "name": "矩阵绿",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/digital-art/matrix-digital-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 35,
+        "saturation": -10,
+        "vibrance": 0,
+        "temperature": -10,
+        "temperature_desc": "cool",
+        "tint": -50,
+        "tint_desc": "strong green shift",
+        "clarity": 30,
+        "shadows": -30,
+        "highlights": 10
+      },
+      "style_keywords": [
+        "matrix green code tint",
+        "sickly green atmosphere",
+        "digital sci-fi",
+        "high contrast"
+      ]
+    }
+  },
+  {
+    "id": "digital_art-4",
+    "category": "数字艺术",
+    "name": "暗黑",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/digital-art/souls-like-grim-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 40,
+        "saturation": -25,
+        "vibrance": -10,
+        "temperature": 10,
+        "temperature_desc": "warm yellow",
+        "tint": -15,
+        "tint_desc": "green shift",
+        "clarity": 50,
+        "shadows": -40,
+        "highlights": -10
+      },
+      "style_keywords": [
+        "grim dark fantasy",
+        "desaturated earth tones",
+        "dramatic god rays",
+        "atmospheric haze"
+      ]
+    }
+  },
+  {
+    "id": "digital_art-5",
+    "category": "数字艺术",
+    "name": "风格化游戏",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/digital-art/stylized-pbr-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 25,
+        "saturation": 35,
+        "vibrance": 30,
+        "temperature": 0,
+        "temperature_desc": "neutral",
+        "tint": 0,
+        "clarity": 10,
+        "shadows": 15,
+        "highlights": 10
+      },
+      "style_keywords": [
+        "stylized PBR rendering",
+        "vibrant clean colors",
+        "painterly textures",
+        "ambient occlusion",
+        "soft shading"
+      ]
+    }
+  },
+  {
+    "id": "digital_art-6",
+    "category": "数字艺术",
+    "name": "席德·米德",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/digital-art/syd-mead-style.png",
+    "style": {
+      "instruction": "Apply a comprehensive aesthetic based on the specified cinematic/artistic direction. This is a set of visual components, not just a color grade.",
+      "cinematic_tech": {
+        "camera_and_lens": [
+          "Anamorphic lens characteristics (horizontal flares, oval bokeh)",
+          "Deep depth of field to show environmental detail"
+        ],
+        "film_stock_and_format": [
+          "35mm film stock with noticeable grain",
+          "Gouache painting aesthetic as a source style",
+          "Mastery of architectural rendering and perspective"
+        ]
+      },
+      "lighting_setup": {
+        "philosophy": [
+          "Light is used to create mood and reveal form",
+          "Sci-Fi Noir"
+        ],
+        "key_techniques": [
+          "Strong, dramatic backlighting to create silhouettes",
+          "Atmospheric perspective via smoke, haze, and rain",
+          "Low, integrated light sources (vehicle headlights, street-level ads)",
+          "Reflections as a key compositional element"
+        ]
+      },
+      "color_system": {
+        "palette_description": [
+          "Controlled, sophisticated color palettes",
+          "Often analogous colors with a single complementary accent"
+        ],
+        "key_color_relationships": [
+          "High contrast between warm light sources and cool ambient light (Orange and Teal is a descendant)",
+          "Color defines form and mood"
+        ]
+      },
+      "material_and_texture": {
+        "dominant_materials": [
+          "High-tech (chrome, glass) juxtaposed with low-tech (brick, concrete)",
+          "Heavy, functional machinery"
+        ],
+        "surface_properties": [
+          "Ubiquitous wet, reflective surfaces",
+          "Visible material history: rust, grime, wear-and-tear",
+          "Tangible, physical presence of technology"
+        ]
+      },
+      "composition_and_framing": {
+        "shot_type": [
+          "Street-level perspective",
+          "Complex, layered compositions with foreground, midground, and background elements"
+        ],
+        "key_principles": [
+          "Industrial Design-driven composition",
+          "Functionality and plausibility first",
+          "A dense, lived-in world"
+        ]
+      }
+    }
+  },
+  {
+    "id": "digital_art-7",
+    "category": "数字艺术",
+    "name": "蒸汽波",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/digital-art/vaporwave-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 15,
+        "saturation": 20,
+        "vibrance": 30,
+        "temperature": -10,
+        "temperature_desc": "cool",
+        "tint": 40,
+        "tint_desc": "strong magenta/pink",
+        "clarity": -10,
+        "shadows": 20,
+        "highlights": -10
+      },
+      "style_keywords": [
+        "vaporwave aesthetic",
+        "lo-fi retro",
+        "pink and purple gradient",
+        "nostalgic dreamscape",
+        "soft glow"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-0",
+    "category": "致敬导演",
+    "name": "韦斯·安德森",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/wes-anderson-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": -20,
+        "saturation": 30,
+        "vibrance": 25,
+        "temperature": 15,
+        "temperature_desc": "warm",
+        "tint": 10,
+        "clarity": 20,
+        "shadows": 0,
+        "highlights": 0
+      },
+      "style_keywords": [
+        "pastel color palette",
+        "soft muted tones",
+        "vintage storybook aesthetic",
+        "warm retro feel",
+        "deliberate artificial lighting",
+        "symmetrical composition lighting"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-1",
+    "category": "致敬导演",
+    "name": "王家卫",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/wong-kar-wai-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 40,
+        "saturation": 50,
+        "vibrance": 30,
+        "temperature": 0,
+        "temperature_desc": "split warm/cool",
+        "tint": 0,
+        "clarity": 0,
+        "shadows": 20,
+        "highlights": -30
+      },
+      "style_keywords": [
+        "saturated neon color palette",
+        "lush impressionistic visuals",
+        "dreamy romantic atmosphere",
+        "smeared light trails effect",
+        "step-printing motion blur aesthetic"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-2",
+    "category": "致敬导演",
+    "name": "大卫·芬奇",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/david-fincher-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 30,
+        "saturation": -30,
+        "vibrance": -20,
+        "temperature": -20,
+        "temperature_desc": "cool",
+        "tint": 15,
+        "tint_desc": "green/yellow",
+        "clarity": 30,
+        "shadows": -40,
+        "highlights": -20
+      },
+      "style_keywords": [
+        "sickly green-yellow tint",
+        "desaturated clinical look",
+        "cold institutional feel",
+        "oppressive shadow detail"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-3",
+    "category": "致敬导演",
+    "name": "克里斯托弗·诺兰",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/christopher-nolan-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 25,
+        "saturation": 10,
+        "vibrance": 0,
+        "temperature": 5,
+        "temperature_desc": "neutral to warm",
+        "tint": 0,
+        "clarity": 25,
+        "shadows": -20,
+        "highlights": 15
+      },
+      "style_keywords": [
+        "IMAX large format clarity",
+        "photochemical film finish",
+        "natural realistic color",
+        "rich blacks deep shadows",
+        "warm golden highlights",
+        "high dynamic range"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-4",
+    "category": "致敬导演",
+    "name": "丹尼斯·维伦纽瓦",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/denis-villeneuve-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 35,
+        "saturation": -25,
+        "vibrance": -15,
+        "temperature": -30,
+        "temperature_desc": "cool or warm (+40)",
+        "tint": 0,
+        "clarity": 40,
+        "shadows": -50,
+        "highlights": -30
+      },
+      "style_keywords": [
+        "muted brutalist aesthetic",
+        "orange teal split toning",
+        "monochromatic color schemes",
+        "atmospheric haze"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-5",
+    "category": "致敬导演",
+    "name": "斯坦利·库布里克",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/stanley-kubrick-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 30,
+        "saturation": 20,
+        "vibrance": 0,
+        "temperature": 0,
+        "temperature_desc": "varies",
+        "tint": 0,
+        "clarity": 35,
+        "shadows": -30,
+        "highlights": 10
+      },
+      "style_keywords": [
+        "cold detached tone",
+        "bold primary colors",
+        "stark white spaces",
+        "clinical precision lighting"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-6",
+    "category": "致敬导演",
+    "name": "昆汀·塔伦蒂诺",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/quentin-tarantino-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 25,
+        "saturation": 25,
+        "vibrance": 20,
+        "temperature": 30,
+        "temperature_desc": "warm",
+        "tint": 5,
+        "clarity": 0,
+        "shadows": 15,
+        "highlights": 10
+      },
+      "style_keywords": [
+        "warm 1970s film aesthetic",
+        "rich saturated colors",
+        "golden warm tones",
+        "35mm film grain texture",
+        "nostalgic retro palette"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-7",
+    "category": "致敬导演",
+    "name": "雷德利·斯科特",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/ridley-scott-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 40,
+        "saturation": -10,
+        "vibrance": 0,
+        "temperature": -40,
+        "temperature_desc": "cool blue or warm amber (+50)",
+        "tint": 0,
+        "clarity": 30,
+        "shadows": -40,
+        "highlights": -20
+      },
+      "style_keywords": [
+        "atmospheric smoke and haze effect",
+        "chiaroscuro lighting",
+        "dramatic backlighting"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-8",
+    "category": "致敬导演",
+    "name": "马丁·斯科塞斯",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/martin-scorsese-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 30,
+        "saturation": 15,
+        "vibrance": 10,
+        "temperature": 20,
+        "temperature_desc": "warm",
+        "tint": 0,
+        "clarity": 20,
+        "shadows": -20,
+        "highlights": 10
+      },
+      "style_keywords": [
+        "warm amber tones",
+        "rich saturated reds",
+        "urban night atmosphere",
+        "expressive lighting"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-9",
+    "category": "致敬导演",
+    "name": "吉尔莫·德尔·托罗",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/guillermo-del-toro-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 35,
+        "saturation": 30,
+        "vibrance": 25,
+        "temperature": 0,
+        "temperature_desc": "steel blue (-30) to amber gold (+50)",
+        "tint": 0,
+        "clarity": 0,
+        "shadows": -30,
+        "highlights": -20
+      },
+      "style_keywords": [
+        "amber and steel-blue duality",
+        "rich jewel tones",
+        "deep shadows",
+        "warm golden candlelight",
+        "cold moonlit blue contrast"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-10",
+    "category": "致敬导演",
+    "name": "索菲亚·科波拉",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/sofia-coppola-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": -25,
+        "saturation": -15,
+        "vibrance": 10,
+        "temperature": 15,
+        "temperature_desc": "warm",
+        "tint": 10,
+        "tint_desc": "pink",
+        "clarity": 0,
+        "shadows": 30,
+        "highlights": -20
+      },
+      "style_keywords": [
+        "dreamy soft focus",
+        "hazy pastel palette",
+        "ethereal feminine aesthetic",
+        "soft natural light",
+        "muted romantic tones"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-11",
+    "category": "致敬导演",
+    "name": "扎克·施奈德",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/zack-snyder-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 50,
+        "saturation": -40,
+        "vibrance": -30,
+        "temperature": -20,
+        "temperature_desc": "cool",
+        "tint": 10,
+        "clarity": 40,
+        "shadows": -50,
+        "highlights": 20
+      },
+      "style_keywords": [
+        "desaturated muted palette",
+        "high contrast dramatic",
+        "crushed blacks lifted highlights",
+        "bronze sepia tones"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-12",
+    "category": "致敬导演",
+    "name": "科恩兄弟",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/coen-brothers-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 25,
+        "saturation": 10,
+        "vibrance": 0,
+        "temperature": 0,
+        "temperature_desc": "varies",
+        "tint": 0,
+        "clarity": 25,
+        "shadows": -25,
+        "highlights": -15
+      },
+      "style_keywords": [
+        "natural realistic lighting",
+        "sepia dusty tones",
+        "cold blue tones",
+        "meticulous composition lighting"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-13",
+    "category": "致敬导演",
+    "name": "黑泽明",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/akira-kurosawa-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 40,
+        "saturation": 20,
+        "vibrance": 0,
+        "temperature": 0,
+        "temperature_desc": "neutral",
+        "tint": 0,
+        "clarity": 30,
+        "shadows": -30,
+        "highlights": 10
+      },
+      "style_keywords": [
+        "bold primary colors",
+        "high contrast",
+        "telephoto lens compression effect",
+        "natural weather elements lighting"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-14",
+    "category": "致敬导演",
+    "name": "阿尔弗雷德·希区柯克",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/alfred-hitchcock-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 35,
+        "saturation": 25,
+        "vibrance": 0,
+        "temperature": 0,
+        "temperature_desc": "varies",
+        "tint": 0,
+        "clarity": 20,
+        "shadows": -35,
+        "highlights": 15
+      },
+      "style_keywords": [
+        "Technicolor vibrancy",
+        "suspenseful dramatic lighting",
+        "bold color symbolism",
+        "noir shadow play"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-15",
+    "category": "致敬导演",
+    "name": "泰伦斯·马力克",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/terrence-malick-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": -15,
+        "saturation": 15,
+        "vibrance": 20,
+        "temperature": 25,
+        "temperature_desc": "golden",
+        "tint": 0,
+        "clarity": -10,
+        "shadows": 25,
+        "highlights": -30
+      },
+      "style_keywords": [
+        "magic hour golden light",
+        "natural soft diffused lighting",
+        "ethereal dreamlike atmosphere",
+        "warm amber sunset tones"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-16",
+    "category": "致敬导演",
+    "name": "佩德罗·阿莫多瓦",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/pedro-almodovar-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 20,
+        "saturation": 50,
+        "vibrance": 40,
+        "temperature": 20,
+        "temperature_desc": "warm",
+        "tint": 5,
+        "clarity": 0,
+        "shadows": 10,
+        "highlights": 10
+      },
+      "style_keywords": [
+        "bold saturated primary colors",
+        "dominant red palette",
+        "vibrant passionate tones",
+        "rich jewel tones",
+        "warm skin tones"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-17",
+    "category": "致敬导演",
+    "name": "大卫·林奇",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/david-lynch-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 40,
+        "saturation": 30,
+        "vibrance": 0,
+        "temperature": 0,
+        "temperature_desc": "varies (warm/cool contrast)",
+        "tint": 0,
+        "clarity": 25,
+        "shadows": -40,
+        "highlights": -20
+      },
+      "style_keywords": [
+        "surreal uncanny atmosphere",
+        "saturated colors",
+        "deep shadow mystery",
+        "neon noir aesthetic",
+        "dreamlike unsettling beauty"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-18",
+    "category": "致敬导演",
+    "name": "安德烈·塔可夫斯基",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/andrei-tarkovsky-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 20,
+        "saturation": -20,
+        "vibrance": 0,
+        "temperature": -15,
+        "temperature_desc": "cool",
+        "tint": 0,
+        "clarity": 15,
+        "shadows": 20,
+        "highlights": -25
+      },
+      "style_keywords": [
+        "sepia earth tones",
+        "meditative contemplative atmosphere",
+        "muted desaturated palette",
+        "spiritual metaphysical mood"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-19",
+    "category": "致敬导演",
+    "name": "奉俊昊",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/bong-joon-ho-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 30,
+        "saturation": 15,
+        "vibrance": 10,
+        "temperature": -5,
+        "temperature_desc": "neutral to cool",
+        "tint": 0,
+        "clarity": 25,
+        "shadows": -25,
+        "highlights": -15
+      },
+      "style_keywords": [
+        "meticulous controlled palette",
+        "naturalistic aesthetic",
+        "rain and water atmosphere",
+        "precise lighting"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-20",
+    "category": "致敬导演",
+    "name": "保罗·托马斯·安德森",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/paul-thomas-anderson-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 25,
+        "saturation": 20,
+        "vibrance": 15,
+        "temperature": 25,
+        "temperature_desc": "warm",
+        "tint": 0,
+        "clarity": 20,
+        "shadows": -20,
+        "highlights": 10
+      },
+      "style_keywords": [
+        "warm 1970s film stock",
+        "rich amber period tones",
+        "elegant classical lighting",
+        "naturalistic skin tones"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-21",
+    "category": "致敬导演",
+    "name": "斯派克·李",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/spike-lee-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 35,
+        "saturation": 40,
+        "vibrance": 30,
+        "temperature": 30,
+        "temperature_desc": "warm",
+        "tint": 0,
+        "clarity": 25,
+        "shadows": -20,
+        "highlights": 15
+      },
+      "style_keywords": [
+        "vibrant saturated colors",
+        "bold red orange yellow",
+        "hot summer heat tones",
+        "kinetic energetic palette"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-22",
+    "category": "致敬导演",
+    "name": "格蕾塔·葛韦格",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/greta-gerwig-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": -10,
+        "saturation": 20,
+        "vibrance": 25,
+        "temperature": 20,
+        "temperature_desc": "warm",
+        "tint": 10,
+        "clarity": 0,
+        "shadows": 20,
+        "highlights": -15
+      },
+      "style_keywords": [
+        "warm golden natural light",
+        "soft feminine palette",
+        "nostalgic warmth",
+        "pastel pink tones",
+        "intimate domestic lighting"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-23",
+    "category": "致敬导演",
+    "name": "宫崎骏",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/hayao-miyazaki-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 15,
+        "saturation": 35,
+        "vibrance": 40,
+        "temperature": 15,
+        "temperature_desc": "warm",
+        "tint": 0,
+        "clarity": 10,
+        "shadows": 15,
+        "highlights": -10
+      },
+      "style_keywords": [
+        "lush green nature palette",
+        "soft watercolor aesthetic",
+        "magical wonder atmosphere",
+        "rich blue sky",
+        "warm nostalgic tones"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-24",
+    "category": "致敬导演",
+    "name": "让-吕克·戈达尔",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/jean-luc-godard-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 30,
+        "saturation": 35,
+        "vibrance": 0,
+        "temperature": 0,
+        "temperature_desc": "neutral",
+        "tint": 0,
+        "clarity": 20,
+        "shadows": -20,
+        "highlights": 10
+      },
+      "style_keywords": [
+        "bold primary color blocks",
+        "French New Wave aesthetic",
+        "saturated red blue yellow",
+        "pop art color sensibility"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-25",
+    "category": "致敬导演",
+    "name": "迈克尔·曼",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/michael-mann-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 35,
+        "saturation": -15,
+        "vibrance": -10,
+        "temperature": -30,
+        "temperature_desc": "cool blue",
+        "tint": 0,
+        "clarity": 35,
+        "shadows": -40,
+        "highlights": -20
+      },
+      "style_keywords": [
+        "digital video aesthetic",
+        "cool blue urban tones",
+        "crisp sharp detail",
+        "neon reflections"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-26",
+    "category": "致敬导演",
+    "name": "约格斯·兰西莫斯",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/yorgos-lanthimos-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 30,
+        "saturation": 25,
+        "vibrance": 20,
+        "temperature": -10,
+        "temperature_desc": "cool",
+        "tint": 0,
+        "clarity": 25,
+        "shadows": -25,
+        "highlights": 15
+      },
+      "style_keywords": [
+        "absurdist surreal palette",
+        "period drama richness",
+        "bold unconventional lighting",
+        "theatrical atmosphere"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-27",
+    "category": "致敬导演",
+    "name": "罗杰·迪金斯",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/roger-deakins-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 30,
+        "saturation": -10,
+        "vibrance": 10,
+        "temperature": 0,
+        "temperature_desc": "varies",
+        "tint": 0,
+        "clarity": 30,
+        "shadows": -30,
+        "highlights": -20
+      },
+      "style_keywords": [
+        "natural motivated lighting",
+        "single source illumination",
+        "atmospheric depth and haze",
+        "precise exposure control",
+        "painterly composition"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-28",
+    "category": "致敬导演",
+    "name": "艾曼努尔·卢贝兹基",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/emmanuel-lubezki-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 20,
+        "saturation": 10,
+        "vibrance": 15,
+        "temperature": 20,
+        "temperature_desc": "golden",
+        "tint": 0,
+        "clarity": 15,
+        "shadows": 15,
+        "highlights": -25
+      },
+      "style_keywords": [
+        "natural light only",
+        "magic hour golden glow",
+        "long take fluidity",
+        "immersive atmospheric lighting",
+        "soft diffused natural tones"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-29",
+    "category": "致敬导演",
+    "name": "维托里奥·斯托拉罗",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/vittorio-storaro-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 35,
+        "saturation": 40,
+        "vibrance": 30,
+        "temperature": 30,
+        "temperature_desc": "warm",
+        "tint": 0,
+        "clarity": 25,
+        "shadows": -30,
+        "highlights": 10
+      },
+      "style_keywords": [
+        "bold expressive color theory",
+        "warm amber orange",
+        "dramatic chiaroscuro",
+        "painterly light and shadow"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-30",
+    "category": "致敬导演",
+    "name": "巴里·詹金斯",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/barry-jenkins-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 25,
+        "saturation": 20,
+        "vibrance": 25,
+        "temperature": 15,
+        "temperature_desc": "warm",
+        "tint": 5,
+        "clarity": 0,
+        "shadows": 10,
+        "highlights": -15
+      },
+      "style_keywords": [
+        "rich warm skin tones",
+        "intimate soft lighting",
+        "poetic visual lyricism",
+        "gentle color palette"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-31",
+    "category": "致敬导演",
+    "name": "达米恩·查泽雷",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/damien-chazelle-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 30,
+        "saturation": 35,
+        "vibrance": 30,
+        "temperature": 25,
+        "temperature_desc": "warm",
+        "tint": 0,
+        "clarity": 20,
+        "shadows": -20,
+        "highlights": 15
+      },
+      "style_keywords": [
+        "vibrant saturated colors",
+        "golden hour warmth",
+        "classic Hollywood glamour",
+        "bold primary accents"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-32",
+    "category": "致敬导演",
+    "name": "阿里·艾斯特",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/ari-aster-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 25,
+        "saturation": -10,
+        "vibrance": -5,
+        "temperature": -15,
+        "temperature_desc": "cool",
+        "tint": 0,
+        "clarity": 30,
+        "shadows": -30,
+        "highlights": 20
+      },
+      "style_keywords": [
+        "bright daylight horror aesthetic",
+        "unsettling clarity",
+        "muted pastoral tones",
+        "cold clinical brightness"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-33",
+    "category": "致敬导演",
+    "name": "罗伯特·艾格斯",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/robert-eggers-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 45,
+        "saturation": -50,
+        "vibrance": -40,
+        "temperature": -20,
+        "temperature_desc": "cool",
+        "tint": 0,
+        "clarity": 35,
+        "shadows": -40,
+        "highlights": -20
+      },
+      "style_keywords": [
+        "stark black and white aesthetic",
+        "high contrast period look",
+        "cold grey tones",
+        "candlelight warmth accents"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-34",
+    "category": "致敬导演",
+    "name": "朴赞郁",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/park-chan-wook-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 35,
+        "saturation": 30,
+        "vibrance": 25,
+        "temperature": -10,
+        "temperature_desc": "cool",
+        "tint": 0,
+        "clarity": 30,
+        "shadows": -35,
+        "highlights": -15
+      },
+      "style_keywords": [
+        "rich jewel tones",
+        "deep emerald green",
+        "lush saturated palette",
+        "elegant darkness",
+        "precise controlled lighting"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-35",
+    "category": "致敬导演",
+    "name": "张艺谋",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/zhang-yimou-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 30,
+        "saturation": 50,
+        "vibrance": 40,
+        "temperature": 20,
+        "temperature_desc": "warm",
+        "tint": 0,
+        "clarity": 25,
+        "shadows": -25,
+        "highlights": 10
+      },
+      "style_keywords": [
+        "bold saturated primary colors",
+        "dominant red",
+        "rich golden yellow",
+        "vibrant blue accents",
+        "theatrical color blocking"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-36",
+    "category": "致敬导演",
+    "name": "李安",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/ang-lee-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 25,
+        "saturation": 15,
+        "vibrance": 20,
+        "temperature": 10,
+        "temperature_desc": "warm",
+        "tint": 0,
+        "clarity": 20,
+        "shadows": -15,
+        "highlights": -10
+      },
+      "style_keywords": [
+        "natural elegant lighting",
+        "subtle color harmony",
+        "classical composition",
+        "soft naturalistic tones"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-37",
+    "category": "致敬导演",
+    "name": "加斯帕·诺",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/gaspar-noe-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 40,
+        "saturation": 60,
+        "vibrance": 50,
+        "temperature": 0,
+        "temperature_desc": "varies extreme",
+        "tint": 0,
+        "clarity": 20,
+        "shadows": -30,
+        "highlights": 20
+      },
+      "style_keywords": [
+        "extreme saturated neon colors",
+        "strobing color shifts",
+        "aggressive color palette",
+        "psychedelic visual intensity"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-38",
+    "category": "致敬导演",
+    "name": "尼古拉斯·温丁·雷弗恩",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/nicolas-winding-refn-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 45,
+        "saturation": 40,
+        "vibrance": 35,
+        "temperature": -30,
+        "temperature_desc": "cool",
+        "tint": 0,
+        "clarity": 30,
+        "shadows": -50,
+        "highlights": 10
+      },
+      "style_keywords": [
+        "neon pink blue palette",
+        "high contrast noir",
+        "saturated color pools",
+        "stylized darkness",
+        "electric color intensity"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-39",
+    "category": "致敬导演",
+    "name": "达里奥·阿基多",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/dario-argento-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 40,
+        "saturation": 50,
+        "vibrance": 45,
+        "temperature": 0,
+        "temperature_desc": "varies extreme",
+        "tint": 0,
+        "clarity": 25,
+        "shadows": -35,
+        "highlights": 15
+      },
+      "style_keywords": [
+        "giallo color palette",
+        "bold red blue green",
+        "expressionist lighting",
+        "saturated primary colors",
+        "theatrical color drama"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-40",
+    "category": "致敬导演",
+    "name": "弗朗索瓦·特吕弗",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/francois-truffaut-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 20,
+        "saturation": 15,
+        "vibrance": 10,
+        "temperature": 10,
+        "temperature_desc": "warm",
+        "tint": 0,
+        "clarity": 15,
+        "shadows": -10,
+        "highlights": -5
+      },
+      "style_keywords": [
+        "French New Wave naturalism",
+        "soft realistic tones",
+        "gentle warm palette",
+        "intimate lighting",
+        "classic European aesthetic"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-41",
+    "category": "致敬导演",
+    "name": "英格玛·伯格曼",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/ingmar-bergman-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 40,
+        "saturation": -60,
+        "saturation_desc": "B&W",
+        "vibrance": 0,
+        "temperature": 0,
+        "temperature_desc": "neutral",
+        "tint": 0,
+        "clarity": 35,
+        "shadows": -40,
+        "highlights": 20
+      },
+      "style_keywords": [
+        "stark high contrast black and white",
+        "theatrical close-up lighting",
+        "psychological intensity",
+        "stark minimalism"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-42",
+    "category": "致敬导演",
+    "name": "费德里科·费里尼",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/federico-fellini-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 25,
+        "saturation": 30,
+        "vibrance": 25,
+        "temperature": 15,
+        "temperature_desc": "warm",
+        "tint": 0,
+        "clarity": 20,
+        "shadows": -20,
+        "highlights": 10
+      },
+      "style_keywords": [
+        "dreamlike carnival atmosphere",
+        "warm Mediterranean tones",
+        "soft diffused light",
+        "theatrical spectacle lighting"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-43",
+    "category": "致敬导演",
+    "name": "维尔纳·赫尔佐格",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/werner-herzog-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 30,
+        "saturation": 10,
+        "vibrance": 15,
+        "temperature": 0,
+        "temperature_desc": "neutral",
+        "tint": 0,
+        "clarity": 25,
+        "shadows": -25,
+        "highlights": -10
+      },
+      "style_keywords": [
+        "raw natural documentary aesthetic",
+        "harsh natural lighting",
+        "earthy organic tones",
+        "unpolished authentic look"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-44",
+    "category": "致敬导演",
+    "name": "拉斯·冯·提尔",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/lars-von-trier-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 35,
+        "saturation": -25,
+        "vibrance": -20,
+        "temperature": -20,
+        "temperature_desc": "cool",
+        "tint": 0,
+        "clarity": 30,
+        "shadows": -30,
+        "highlights": -15
+      },
+      "style_keywords": [
+        "Dogme 95 raw aesthetic",
+        "desaturated muted tones",
+        "handheld natural light",
+        "cold stark atmosphere"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-45",
+    "category": "致敬导演",
+    "name": "维姆·文德斯",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/wim-wenders-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 20,
+        "saturation": 15,
+        "vibrance": 20,
+        "temperature": 10,
+        "temperature_desc": "warm",
+        "tint": 0,
+        "clarity": 15,
+        "shadows": 10,
+        "highlights": -10
+      },
+      "style_keywords": [
+        "road movie aesthetic",
+        "warm nostalgic tones",
+        "soft natural light",
+        "contemplative atmosphere",
+        "European art house palette"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-46",
+    "category": "致敬导演",
+    "name": "吉姆·贾木许",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/jim-jarmusch-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 25,
+        "saturation": -20,
+        "vibrance": -15,
+        "temperature": -10,
+        "temperature_desc": "cool",
+        "tint": 0,
+        "clarity": 20,
+        "shadows": 15,
+        "highlights": -15
+      },
+      "style_keywords": [
+        "indie minimalist aesthetic",
+        "muted cool tones",
+        "deadpan flat lighting",
+        "understated color palette"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-47",
+    "category": "致敬导演",
+    "name": "凯莉·雷查德",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/kelly-reichardt-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 15,
+        "saturation": -10,
+        "vibrance": 5,
+        "temperature": 0,
+        "temperature_desc": "neutral",
+        "tint": 0,
+        "clarity": 15,
+        "shadows": 10,
+        "highlights": -20
+      },
+      "style_keywords": [
+        "quiet naturalistic aesthetic",
+        "muted earth tones",
+        "soft diffused daylight",
+        "understated realism"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-48",
+    "category": "致敬导演",
+    "name": "克莱尔·德尼",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/claire-denis-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 30,
+        "saturation": 20,
+        "vibrance": 15,
+        "temperature": 20,
+        "temperature_desc": "warm",
+        "tint": 0,
+        "clarity": 20,
+        "shadows": -25,
+        "highlights": -10
+      },
+      "style_keywords": [
+        "sensual tactile lighting",
+        "warm skin tones",
+        "intimate close-up atmosphere",
+        "rich shadows"
+      ]
+    }
+  },
+  {
+    "id": "director_homage-49",
+    "category": "致敬导演",
+    "name": "赵婷",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/director-homage/chloe-zhao-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 20,
+        "saturation": 10,
+        "vibrance": 15,
+        "temperature": 25,
+        "temperature_desc": "golden",
+        "tint": 0,
+        "clarity": 15,
+        "shadows": 15,
+        "highlights": -25
+      },
+      "style_keywords": [
+        "magic hour natural light",
+        "golden hour warmth",
+        "vast landscape atmosphere",
+        "soft naturalistic tones",
+        "poetic documentary aesthetic"
+      ]
+    }
+  },
+  {
+    "id": "dramatic_tension-0",
+    "category": "戏剧张力",
+    "name": "罪恶之城",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/dramatic-tension/sin-city-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 50,
+        "saturation": -100,
+        "vibrance": -100,
+        "temperature": 0,
+        "temperature_desc": "neutral",
+        "tint": 0,
+        "clarity": 40,
+        "shadows": -50,
+        "highlights": 20
+      },
+      "style_keywords": [
+        "Sin City graphic novel style",
+        "high contrast black and white",
+        "ink noir aesthetic",
+        "stark silhouette"
+      ]
+    }
+  },
+  {
+    "id": "dramatic_tension-1",
+    "category": "戏剧张力",
+    "name": "明暗对照",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/dramatic-tension/chiaroscuro-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 45,
+        "saturation": -10,
+        "vibrance": 0,
+        "temperature": 15,
+        "temperature_desc": "warm",
+        "tint": 0,
+        "clarity": 35,
+        "shadows": -60,
+        "highlights": 10
+      },
+      "style_keywords": [
+        "Chiaroscuro lighting",
+        "Caravaggio style",
+        "deep black shadows",
+        "dramatic spotlight",
+        "high contrast painterly"
+      ]
+    }
+  },
+  {
+    "id": "dramatic_tension-2",
+    "category": "戏剧张力",
+    "name": "黑色电影",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/dramatic-tension/film-noir-b-and-w-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 55,
+        "saturation": -100,
+        "vibrance": -100,
+        "temperature": 0,
+        "temperature_desc": "neutral",
+        "tint": 0,
+        "clarity": 35,
+        "shadows": -45,
+        "highlights": 15
+      },
+      "style_keywords": [
+        "Film Noir aesthetic",
+        "high contrast black and white",
+        "hard lighting",
+        "venetian blind shadows",
+        "mystery atmosphere"
+      ]
+    }
+  },
+  {
+    "id": "dramatic_tension-3",
+    "category": "戏剧张力",
+    "name": "剪影",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/dramatic-tension/silhouette-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 50,
+        "saturation": 10,
+        "vibrance": 10,
+        "temperature": 0,
+        "temperature_desc": "neutral",
+        "tint": 0,
+        "clarity": 20,
+        "shadows": -80,
+        "highlights": 10
+      },
+      "style_keywords": [
+        "silhouette photography",
+        "backlit subject",
+        "pure black shape",
+        "bright dramatic background",
+        "graphic contrast"
+      ]
+    }
+  },
+  {
+    "id": "dramatic_tension-4",
+    "category": "戏剧张力",
+    "name": "意式西部",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/dramatic-tension/spaghetti-western-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 45,
+        "saturation": 20,
+        "vibrance": 15,
+        "temperature": 35,
+        "temperature_desc": "hot warm",
+        "tint": 0,
+        "clarity": 40,
+        "shadows": -35,
+        "highlights": 20
+      },
+      "style_keywords": [
+        "Spaghetti Western aesthetic",
+        "harsh sunlight",
+        "sweaty bronze skin",
+        "deep blue sky",
+        "gritty high contrast"
+      ]
+    }
+  },
+  {
+    "id": "dramatic_tension-5",
+    "category": "戏剧张力",
+    "name": "漂白冲印",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/dramatic-tension/bleach-bypass-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 50,
+        "saturation": -40,
+        "vibrance": -30,
+        "temperature": -10,
+        "temperature_desc": "cool",
+        "tint": 0,
+        "clarity": 45,
+        "shadows": -40,
+        "highlights": 30
+      },
+      "style_keywords": [
+        "bleach bypass process",
+        "gritty war movie look",
+        "high contrast desaturated",
+        "silver retention",
+        "harsh texture"
+      ]
+    }
+  },
+  {
+    "id": "dramatic_tension-6",
+    "category": "戏剧张力",
+    "name": "热浪",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/dramatic-tension/heatwave-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 35,
+        "saturation": 30,
+        "vibrance": 25,
+        "temperature": 50,
+        "temperature_desc": "extreme warm",
+        "tint": 10,
+        "clarity": -10,
+        "shadows": 10,
+        "highlights": 40
+      },
+      "style_keywords": [
+        "extreme heat atmosphere",
+        "burning orange sun",
+        "scorching light",
+        "oppressive warmth",
+        "hazy distortion"
+      ]
+    }
+  },
+  {
+    "id": "dramatic_tension-7",
+    "category": "戏剧张力",
+    "name": "冷月光",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/dramatic-tension/moonlight-blue-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 35,
+        "saturation": -10,
+        "vibrance": -10,
+        "temperature": -45,
+        "temperature_desc": "extreme cool blue",
+        "tint": 10,
+        "clarity": 20,
+        "shadows": -30,
+        "highlights": -20
+      },
+      "style_keywords": [
+        "cinematic moonlight",
+        "day for night technique",
+        "cold blue monochrome",
+        "mysterious night atmosphere",
+        "deep shadows"
+      ]
+    }
+  },
+  {
+    "id": "dramatic_tension-8",
+    "category": "戏剧张力",
+    "name": "闪光灯",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/dramatic-tension/flash-hard-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 45,
+        "saturation": 15,
+        "vibrance": 10,
+        "temperature": -5,
+        "temperature_desc": "slightly cool",
+        "tint": 0,
+        "clarity": 35,
+        "shadows": -40,
+        "highlights": 40
+      },
+      "style_keywords": [
+        "direct flash photography",
+        "hard shadows",
+        "overexposed foreground",
+        "dark background",
+        "raw paparazzi look"
+      ]
+    }
+  },
+  {
+    "id": "dramatic_tension-9",
+    "category": "戏剧张力",
+    "name": "深空",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/dramatic-tension/deep-space-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 60,
+        "saturation": -20,
+        "vibrance": 0,
+        "temperature": -20,
+        "temperature_desc": "cool",
+        "tint": 0,
+        "clarity": 50,
+        "shadows": -60,
+        "highlights": 30
+      },
+      "style_keywords": [
+        "deep space void",
+        "infinite black background",
+        "piercing bright lights",
+        "sci-fi starkness",
+        "zero gravity atmosphere"
+      ]
+    }
+  },
+  {
+    "id": "extensions-0",
+    "category": "扩展",
+    "name": "Blender",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/extensions/blender-eevee-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 30,
+        "saturation": 20,
+        "vibrance": 25,
+        "temperature": 0,
+        "temperature_desc": "neutral",
+        "tint": 0,
+        "clarity": 35,
+        "shadows": -15,
+        "highlights": 10
+      },
+      "style_keywords": [
+        "Blender Eevee render",
+        "real-time rendering",
+        "clean toon shading",
+        "soft ambient occlusion"
+      ]
+    }
+  },
+  {
+    "id": "extensions-1",
+    "category": "扩展",
+    "name": "交叉冲洗",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/extensions/cross-process-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 35,
+        "saturation": 35,
+        "vibrance": 25,
+        "temperature": -15,
+        "temperature_desc": "cool",
+        "tint": -20,
+        "tint_desc": "green shift",
+        "clarity": 15,
+        "shadows": 15,
+        "highlights": 10
+      },
+      "style_keywords": [
+        "cross processed film",
+        "color shift",
+        "cyan shadows",
+        "yellow highlights",
+        "experimental film look"
+      ]
+    }
+  },
+  {
+    "id": "extensions-2",
+    "category": "扩展",
+    "name": "双色调",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/extensions/duotone-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 40,
+        "saturation": 30,
+        "vibrance": 20,
+        "temperature": 0,
+        "temperature_desc": "varies by color pair",
+        "tint": 0,
+        "clarity": 20,
+        "shadows": -30,
+        "highlights": 20
+      },
+      "style_keywords": [
+        "duotone color effect",
+        "two-color gradient",
+        "graphic poster aesthetic",
+        "bold color contrast"
+      ]
+    }
+  },
+  {
+    "id": "extensions-3",
+    "category": "扩展",
+    "name": "Octane",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/extensions/octane-render-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 35,
+        "saturation": 15,
+        "vibrance": 20,
+        "temperature": 10,
+        "temperature_desc": "warm",
+        "tint": 0,
+        "clarity": 45,
+        "shadows": -25,
+        "highlights": 15
+      },
+      "style_keywords": [
+        "Octane render quality",
+        "path tracing",
+        "physically accurate lighting",
+        "subsurface scattering"
+      ]
+    }
+  },
+  {
+    "id": "extensions-4",
+    "category": "扩展",
+    "name": "伦勃朗光",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/extensions/rembrandt-lighting-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 40,
+        "saturation": -5,
+        "vibrance": 0,
+        "temperature": 20,
+        "temperature_desc": "warm",
+        "tint": 0,
+        "clarity": 30,
+        "shadows": -45,
+        "highlights": 5
+      },
+      "style_keywords": [
+        "Rembrandt lighting",
+        "triangle light patch",
+        "classical portrait",
+        "warm chiaroscuro"
+      ]
+    }
+  },
+  {
+    "id": "extensions-5",
+    "category": "扩展",
+    "name": "轮廓光",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/extensions/rim-light-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 50,
+        "saturation": 10,
+        "vibrance": 15,
+        "temperature": 0,
+        "temperature_desc": "neutral",
+        "tint": 0,
+        "clarity": 25,
+        "shadows": -55,
+        "highlights": 25
+      },
+      "style_keywords": [
+        "rim lighting",
+        "backlit edge glow",
+        "subject separation",
+        "dramatic outline"
+      ]
+    }
+  },
+  {
+    "id": "extensions-6",
+    "category": "扩展",
+    "name": "酸性视觉",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/extensions/acid-trip-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 30,
+        "saturation": 50,
+        "vibrance": 50,
+        "temperature": 0,
+        "temperature_desc": "neutral",
+        "tint": 50,
+        "tint_desc": "strong magenta shift",
+        "clarity": 10,
+        "shadows": -10,
+        "highlights": 20
+      },
+      "style_keywords": [
+        "psychedelic lsd visual",
+        "color cycling",
+        "iridescent colors",
+        "trippy visual distortion",
+        "extreme vibrancy"
+      ]
+    }
+  },
+  {
+    "id": "extensions-7",
+    "category": "扩展",
+    "name": "芭比粉",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/extensions/barbiecore-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 25,
+        "saturation": 50,
+        "vibrance": 40,
+        "temperature": 10,
+        "temperature_desc": "warm",
+        "tint": 40,
+        "tint_desc": "strong magenta/pink",
+        "clarity": 10,
+        "shadows": 0,
+        "highlights": 20
+      },
+      "style_keywords": [
+        "Barbiecore aesthetic",
+        "dominant hot pink",
+        "plastic glossy texture",
+        "vibrant magenta",
+        "bright high key"
+      ]
+    }
+  },
+  {
+    "id": "extensions-8",
+    "category": "扩展",
+    "name": "野兽派",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/extensions/fauvism-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 35,
+        "saturation": 45,
+        "vibrance": 40,
+        "temperature": 20,
+        "temperature_desc": "warm",
+        "tint": 20,
+        "tint_desc": "magenta",
+        "clarity": 15,
+        "shadows": -10,
+        "highlights": 10
+      },
+      "style_keywords": [
+        "Fauvism art style",
+        "Matisse colors",
+        "unnatural wild colors",
+        "strong color contrast",
+        "painterly expressionism"
+      ]
+    }
+  },
+  {
+    "id": "extensions-9",
+    "category": "扩展",
+    "name": "波普艺术",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/extensions/pop-art-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 45,
+        "saturation": 55,
+        "vibrance": 40,
+        "temperature": 0,
+        "temperature_desc": "neutral",
+        "tint": 0,
+        "clarity": 20,
+        "shadows": -10,
+        "highlights": 10
+      },
+      "style_keywords": [
+        "Pop Art aesthetic",
+        "Warhol style",
+        "bold primary colors",
+        "halftone patterns",
+        "flat color blocks"
+      ]
+    }
+  },
+  {
+    "id": "extensions-10",
+    "category": "扩展",
+    "name": "特艺三色",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/extensions/technicolor-3-strip-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 35,
+        "saturation": 45,
+        "vibrance": 30,
+        "temperature": 10,
+        "temperature_desc": "warm",
+        "tint": 0,
+        "clarity": 20,
+        "shadows": -25,
+        "highlights": 10
+      },
+      "style_keywords": [
+        "Technicolor 3-strip process",
+        "golden age hollywood",
+        "lush saturated colors",
+        "deep reds and blues",
+        "vivid cinematic look"
+      ]
+    }
+  },
+  {
+    "id": "extensions-11",
+    "category": "扩展",
+    "name": "热成像",
+    "thumbnail": "https://wlpaas.oss-cn-shanghai.aliyuncs.com/dify/public/image/style_qy/extensions/thermal-imaging-style.jpg",
+    "style": {
+      "instruction": "Keep original image content unchanged, apply color grading style only",
+      "parameters": {
+        "contrast": 50,
+        "saturation": 60,
+        "vibrance": 50,
+        "temperature": 0,
+        "temperature_desc": "neutral",
+        "tint": 0,
+        "clarity": 10,
+        "shadows": -40,
+        "highlights": 40
+      },
+      "style_keywords": [
+        "thermal imaging heat map",
+        "false color spectrum",
+        "extreme rainbow gradient",
+        "blue to red gradient"
+      ]
+    }
+  }
+]

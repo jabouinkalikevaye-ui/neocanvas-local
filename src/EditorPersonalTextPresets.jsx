@@ -1,0 +1,13 @@
+import React,{useState} from 'react';
+import {subtitlePresets} from '../shared/editor-presets.mjs';
+
+const storageKey='neo-editor-personal-text-presets-v1';
+const readPresets=()=>{try{const items=JSON.parse(localStorage.getItem(storageKey)||'[]');return Array.isArray(items)?items.filter(x=>x&&typeof x.id==='string'&&typeof x.title==='string'&&typeof x.text==='string'&&subtitlePresets.some(s=>s.id===x.style)):[]}catch{return []}};
+
+export function EditorPersonalTextPresets({busy,onSubtitle}) {
+  const [items,setItems]=useState(readPresets),[title,setTitle]=useState(''),[text,setText]=useState(''),[style,setStyle]=useState('classic'),[editing,setEditing]=useState(null),[error,setError]=useState('');
+  const persist=next=>{try{localStorage.setItem(storageKey,JSON.stringify(next));setItems(next);setError('');return true}catch{setError('保存失败，请检查本机存储空间');return false}};
+  const clear=()=>{setTitle('');setText('');setStyle('classic');setEditing(null)};
+  const save=()=>{const name=title.trim(),content=text.trim();if(!name||!content){setError('请填写预设名称和文字内容');return}if(name.length>50||content.length>500){setError('预设名称最多 50 字，文字内容最多 500 字');return}if(!editing&&items.length>=100){setError('个人预设最多保存 100 项');return}const record={id:editing||crypto.randomUUID(),title:name,text:content,style};if(persist(editing?items.map(x=>x.id===editing?record:x):[...items,record]))clear()};
+  return <section className="editor-personal-presets"><h3>个人预设</h3><p className="editor-library-hint">保存常用文字和样式，点击即可添加到时间线。</p><div className="editor-personal-form"><input aria-label="预设名称" maxLength={50} placeholder="预设名称" value={title} onChange={e=>setTitle(e.target.value)}/><input aria-label="预设文字" maxLength={500} placeholder="常用文字" value={text} onChange={e=>setText(e.target.value)}/><select aria-label="预设样式" value={style} onChange={e=>setStyle(e.target.value)}>{subtitlePresets.map(s=><option key={s.id} value={s.id}>{s.label}</option>)}</select><button className="secondary" onClick={save}>{editing?'保存修改':'保存预设'}</button>{editing&&<button onClick={clear}>取消</button>}</div>{error&&<p role="alert">{error}</p>}{items.length?<div className="editor-personal-list">{items.map(x=><div key={x.id}><button disabled={busy} onClick={()=>onSubtitle(x.style,x.text)}><strong>{x.title}</strong><small>{x.text}</small></button><button aria-label={'编辑预设 '+x.title} onClick={()=>{setEditing(x.id);setTitle(x.title);setText(x.text);setStyle(x.style)}}>编辑</button><button aria-label={'删除预设 '+x.title} onClick={()=>{persist(items.filter(p=>p.id!==x.id));if(editing===x.id)clear()}}>删除</button></div>)}</div>:<p className="editor-library-empty">还没有个人预设。</p>}</section>;
+}

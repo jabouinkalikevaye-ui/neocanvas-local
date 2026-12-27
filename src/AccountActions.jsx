@@ -1,0 +1,6 @@
+import React,{useState} from 'react';
+import {api} from './store';
+export function AccountActions({account:a,route,busy,action}){
+ const [editing,setEditing]=useState(null),[remove,setRemove]=useState(false);
+ return <><div className="doubao-account-actions"><button className="secondary compact" aria-label={'重命名 '+a.name} disabled={busy} onClick={()=>setEditing(a.name)}>重命名</button><button className="secondary compact" aria-label={'移除 '+a.name} disabled={busy||a.taskCount>0} onClick={()=>setRemove(true)}>移除</button></div>{editing!==null&&<form className="doubao-rename" onSubmit={e=>{e.preventDefault();action(async()=>{const r=await api(`${route}/${a.id}`,{method:'PUT',body:{name:editing}});setEditing(null);return r;});}}><input aria-label={'重命名 '+a.name} value={editing} maxLength={40} onChange={e=>setEditing(e.target.value)}/><button className="secondary" disabled={busy}>保存</button><button className="secondary" type="button" onClick={()=>setEditing(null)}>取消</button></form>}{remove&&<div className="doubao-remove" role="alert"><p>从列表移除“{a.name}”？本机登录资料仍保留。</p><button className="secondary" onClick={()=>setRemove(false)}>保留账号</button><button className="primary" disabled={busy} onClick={()=>action(()=>api(`${route}/${a.id}`,{method:'DELETE'}))}>确认移除</button></div>}</>;
+}

@@ -1,0 +1,4 @@
+.editor-track-label.editor-track-controls{display:flex;gap:1px;padding:0 2px;justify-content:flex-end}
+.editor-track-controls>span{font-size:9px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-right:auto}
+.editor-track-controls>button{display:inline-flex;align-items:center;justify-content:center;color:#a5a5a5;flex-shrink:0;padding:0;width:15px;height:24px;font-size:10px;border-radius:3px}
+.editor-track-controls>button:hover,.editor-track-controls>button[aria-pressed=true]{background:#454545;color:#fff}

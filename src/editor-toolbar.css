@@ -1,0 +1,2 @@
+.editor-edit-tools{display:inline-flex;align-items:center;gap:4px}.editor-edit-tools button{display:grid;place-items:center;width:30px;height:30px;border-radius:4px;color:#bbb}.editor-edit-tools button:hover:not(:disabled){background:#414141;color:white}.editor-edit-tools button[aria-pressed=true]{color:#23c7d2}.editor-edit-tools i{height:17px;width:1px;background:#484848;margin:0 3px}
+.editor-recorder{display:inline-flex;align-items:center;gap:5px;border-radius:4px;padding:6px;color:#ccc;font-size:11px}.editor-recorder:hover:not(:disabled){background:#414141;color:#fff}

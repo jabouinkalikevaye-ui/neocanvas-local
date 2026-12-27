@@ -1,0 +1,15 @@
+.node-card.visual-node{background:transparent;border-color:transparent;box-shadow:none}
+.node-card.visual-node.is-selected{border-color:#e5e5e5;box-shadow:0 0 0 1px #ffffff22,0 12px 32px #0006}
+.node-card.visual-node>.node-header{position:absolute;top:0;left:0;right:0;z-index:4;opacity:0;pointer-events:none;border-radius:12px 12px 0 0;background:#1c1c1ce8;transition:opacity .15s}
+.node-card.visual-node.is-selected>.node-header{opacity:1;pointer-events:auto}
+.node-card.visual-node>.node-body{border-radius:12px;overflow:hidden}
+.node-card.visual-node .node-media{margin:0;border:0;border-radius:12px}
+.node-card.visual-node:not(.is-selected) .node-error,.node-card.visual-node:not(.is-selected) .previous-result,.node-card.visual-node:not(.is-selected)>.node-status{display:none}
+.node-card.visual-node:not(.is-selected)>.react-flow__handle{opacity:0}
+.node-card.visual-node:not(.is-selected):hover>.react-flow__handle{opacity:1}
+
+.asset-preview .asset-video-preview { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+.asset-library .asset-batch { position: sticky; top: 0; z-index: 20; background: #1b1b1b; flex-wrap: wrap; }
+
+.asset-export{display:flex;gap:10px;padding:4px 0}.asset-export a,.asset-export button,.node-media-export a,.node-media-export button{color:#ddd;background:#292929;border:1px solid #555;border-radius:5px;padding:4px 8px;font-size:11px;text-decoration:none}.node-media{position:relative}.node-media-export{position:absolute;top:6px;right:6px;z-index:4;display:flex;gap:4px;opacity:0}.node-media:hover .node-media-export,.node-media-export:focus-within{opacity:1}

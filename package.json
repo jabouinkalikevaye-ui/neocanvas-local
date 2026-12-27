@@ -1,0 +1,76 @@
+{
+  "name": "neocanvas-local",
+  "version": "1.0.2",
+  "private": true,
+  "type": "module",
+  "description": "Independent local creative canvas with desktop and MCP support",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "vite build",
+    "start": "node server/index.mjs",
+    "desktop": "electron .",
+    "test": "node --test tests/*.test.mjs",
+    "test:e2e": "node scripts/e2e.mjs",
+    "pack": "npm run build && electron-builder --win portable --x64"
+  },
+  "dependencies": {
+    "@xyflow/react": "12.12.0",
+    "fflate": "0.8.3",
+    "js-yaml": "4.3.2",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "electron": "45.0.0",
+    "electron-builder": "^26.0.0",
+    "vite": "^7.0.0"
+  },
+  "build": {
+    "appId": "local.neocanvas.desktop",
+    "productName": "NeoCanvas",
+    "electronDist": "node_modules/electron/dist",
+    "npmRebuild": false,
+    "directories": {
+      "output": "release-1.0.2"
+    },
+    "files": [
+      "dist/**/*",
+      "server/**/*",
+      "electron/**/*",
+      "package.json",
+      "skills/**/*",
+      "shared/**/*"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "signAndEditExecutable": false
+    },
+    "portable": {
+      "artifactName": "NeoCanvas-${version}-Windows-x64.exe"
+    },
+    "extraResources": [
+      {
+        "from": "tools",
+        "to": "tools"
+      }
+    ],
+    "compression": "store",
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "artifactName": "NeoCanvas-1.0.2-Setup.exe"
+    },
+    "afterPack": "scripts/verify-package.cjs"
+  },
+  "overrides": {
+    "source-map-support": "0.5.21",
+    "mkdirp": "0.5.6"
+  }
+}
