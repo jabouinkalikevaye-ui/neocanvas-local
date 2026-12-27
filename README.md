@@ -24,8 +24,8 @@
     - 文本：OpenAI 兼容 `/v1/chat/completions`（含多模态图片输入）与本地 Ollama (`/api/generate`)。
     - 画布 AI 助手：OpenAI 兼容 Function Calling（Tool Calling）。
     - 语音：OpenAI 兼容 TTS (`/v1/audio/speech`)。
-    - 生图：OpenAI 兼容文生图 (`/v1/images/generations`)。
-    - 视频：自定义 `generic` 异步提交 + `{id}` 轮询网关。
+    - 生图：OpenAI 兼容文生图 (`/v1/images/generations`) 与参考图编辑 (`/v1/images/edits` multipart 上传)。
+    - 视频：内置 **火山方舟 / 即梦 (`volcengine`)**、**可灵 (`kling`)** 以及自定义 `generic` 异步轮询网关适配器。
     - 内置 `POST /api/settings/test` 无扣费 API 连通性检测接口；所有 API Key 均通过 Electron `safeStorage` 或本地 AES-256-GCM 加密存储，绝不返回前端。
 
 ---

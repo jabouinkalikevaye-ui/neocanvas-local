@@ -86,20 +86,76 @@ export async function generate(profile, data, inputs, signal, assetBase) {
   }
   if (data.kind === 'image') {
     if(inputs.some(x=>x.url&&!imageInputs.includes(x)))throw new Error('当前图片接口不支持视频或音频参考');
-    if (referenceImages.length) throw new Error('当前图像接口支持文生图。参考图编辑需要专用接口，不能直接发送到文生图接口');
     const sizes = { '1:1': '1024x1024', '16:9': '1536x1024', '9:16': '1024x1536' };
     const quality = typeof data.quality === 'string' ? data.quality.trim() : '';
-    const r = await post({ model: profile.model, prompt, n: 1, size: sizes[data.aspectRatio] || '1024x1024', ...(quality ? { quality } : {}) });
+    let r;
+    if (referenceImages.length) {
+      if (!/\/images\/edits\/?$/i.test(new URL(profile.endpoint).pathname)) {
+        throw new Error('当前图像接口为文生图地址；如需参考图生图/编辑，请将接口地址配置为兼容的 /v1/images/edits');
+      }
+      const form = new FormData();
+      form.append('model', profile.model);
+      form.append('prompt', prompt);
+      form.append('n', '1');
+      form.append('size', sizes[data.aspectRatio] || '1024x1024');
+      if (quality) form.append('quality', quality);
+      for (const [idx, ref] of referenceImages.entries()) {
+        const refUrl = ref.image_url.url;
+        const m = /^data:(image\/[a-z0-9.+-]+);base64,([A-Za-z0-9+/=\r\n]+)$/i.exec(refUrl);
+        if (!m) throw new Error('参考图编辑接口需要本地素材库中的图片节点');
+        const ext = m[1] === 'image/jpeg' ? 'jpg' : (m[1].split('/')[1] || 'png');
+        const blob = new Blob([Buffer.from(m[2], 'base64')], { type: m[1] });
+        form.append(referenceImages.length > 1 ? 'image[]' : 'image', blob, `ref-${idx + 1}.${ext}`);
+      }
+      const editHeaders = { ...(profile.apiKey ? { Authorization: `Bearer ${profile.apiKey}` } : {}) };
+      r = await fetch(profile.endpoint, { method: 'POST', headers: editHeaders, body: form, signal }).then(readJSON);
+    } else {
+      r = await post({ model: profile.model, prompt, n: 1, size: sizes[data.aspectRatio] || '1024x1024', ...(quality ? { quality } : {}) });
+    }
     const result = r.data?.[0]; if (result?.b64_json) return { base64: result.b64_json, mime: 'image/png', extension: 'png', model: profile.model };
     if (typeof result?.url === 'string' && /^https?:\/\//.test(result.url)) return { url: result.url, model: profile.model };
     throw new Error('接口没有返回图片 URL 或 b64_json');
   }
   if (data.kind !== 'video') throw new Error('不支持的生成节点类型');
+  const imageUrls = referenceImages.map(x => x.image_url.url);
+  if (profile.mode === 'volcengine') {
+    const content = [{ type: 'text', text: prompt }, ...imageUrls.map(url => ({ type: 'image_url', image_url: { url } }))];
+    let r = await post({ model: profile.model, content, ratio: data.aspectRatio || '16:9', duration: Number(data.duration) || 5, ...(data.resolution ? { resolution: String(data.resolution) } : {}) });
+    const taskId = r.id || r.task_id || r.data?.id;
+    const pollTemplate = profile.pollEndpoint || `${profile.endpoint.replace(/\/$/, '')}/{id}`;
+    const extractVolcVideo = x => x.content?.video_url || x.output?.video_url || x.video_url || x.data?.video_url;
+    for (let count = 0; !extractVolcVideo(r) && count < 180; count++) {
+      const st = String(r.status || r.data?.status || '').toLowerCase();
+      if (['failed', 'error', 'cancelled', 'expired'].includes(st)) throw new Error('火山方舟视频任务失败：' + (r.error?.message || st));
+      if (!taskId) throw new Error('火山方舟未返回任务 ID');
+      await delay(3000, signal);
+      r = await fetch(pollTemplate.replace('{id}', encodeURIComponent(taskId)), { headers, signal }).then(readJSON);
+    }
+    const url = extractVolcVideo(r);
+    if (typeof url !== 'string' || !/^https?:\/\//.test(url)) throw new Error('火山方舟视频任务超时或未返回有效 URL');
+    return { url, remoteTaskId: taskId, model: profile.model };
+  }
+  if (profile.mode === 'kling') {
+    const payload = { model_name: profile.model, prompt, aspect_ratio: data.aspectRatio || '16:9', duration: String(Number(data.duration) || 5), ...(imageUrls[0] ? { image: imageUrls[0] } : {}), ...(imageUrls[1] ? { image_tail: imageUrls[1] } : {}) };
+    let r = await post(payload);
+    const taskId = r.data?.task_id || r.task_id || r.id;
+    const pollTemplate = profile.pollEndpoint || `${profile.endpoint.replace(/\/$/, '')}/{id}`;
+    const extractKlingVideo = x => x.data?.task_result?.videos?.[0]?.url || x.video_url || x.data?.video_url;
+    for (let count = 0; !extractKlingVideo(r) && count < 180; count++) {
+      const st = String(r.data?.task_status || r.status || '').toLowerCase();
+      if (['failed', 'error', 'cancelled'].includes(st)) throw new Error('可灵视频任务失败：' + (r.data?.task_status_msg || st));
+      if (!taskId) throw new Error('可灵未返回任务 ID');
+      await delay(3000, signal);
+      r = await fetch(pollTemplate.replace('{id}', encodeURIComponent(taskId)), { headers, signal }).then(readJSON);
+    }
+    const url = extractKlingVideo(r);
+    if (typeof url !== 'string' || !/^https?:\/\//.test(url)) throw new Error('可灵视频任务超时或未返回有效 URL');
+    return { url, remoteTaskId: taskId, model: profile.model };
+  }
   if (referenceImages.some(x => x.image_url.url.includes('/media/'))) throw new Error('视频服务无法读取本地参考文件，请先使用供应商可访问的图片地址');
   const mode = data.videoMode || '';
   if (mode && !['text', 'firstLastFrame', 'reference', 'universal'].includes(mode)) throw new Error('视频生成模式无效');
   if (mode && profile.mode !== 'generic') throw new Error('多模式视频参数仅适用于本应用约定的 generic 网关');
-  const imageUrls = referenceImages.map(x => x.image_url.url);
   if (['firstLastFrame', 'reference'].includes(mode) && !imageUrls.length) throw new Error('当前视频模式需要连接参考图片节点');
   const videoUrls = inputs.filter(x => x.url && (x.kind === 'video' || (x.mime || '').startsWith('video/'))).map(inputUrl);
   const audioUrls = inputs.filter(x => x.url && (x.kind === 'audio' || (x.mime || '').startsWith('audio/'))).map(inputUrl);
